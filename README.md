@@ -1,59 +1,47 @@
-[![Revanth Reddy Abbati — Customer Success Engineer in Hyderabad, India. A metro passes Charminar at sunset.](./assets/skyline.svg)](https://revanthreddyabbati.web.app/)
-
 <p align="center">
-  <a href="https://revanthreddyabbati.web.app/"><img src="./assets/portfolio.svg" width="32%" alt="Portfolio"></a>
-  <a href="https://revanthreddyabbati.web.app/resume.pdf"><img src="./assets/resume.svg" width="32%" alt="Résumé"></a>
-  <a href="https://www.linkedin.com/in/revanth-reddy-abbati/"><img src="./assets/social.svg" width="32%" alt="LinkedIn"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/identity-dark.svg"><img src="./assets/identity-light.svg" alt="Revanth Reddy Abbati, Customer Success Engineer at DispatchTrack, Hyderabad, India" width="60%"></picture><img src="https://revanthreddyabbati.web.app/images/studio.webp" width="39%" alt="Revanth Reddy Abbati">
 </p>
 
-**I debug delivery problems and build tools for the people who solve them.**
-
-At **DispatchTrack**, I support **200+ customers**. I earned a promotion from Technical Support Analyst to Customer Success Engineer within eight months and onboarded **14 customers** in my first five months in the role.
-
-“Who gets the next ticket?” That question led me to build the [Support Ops Suite](https://revanthreddyabbati.web.app/#work), four tools for ticket assignment, case reviews, calls and onboarding.
-
-## Try something I built
-
 <p align="center">
-  <a href="https://revanthabbati.github.io/PayloadGenerator/"><img src="./assets/payload.svg" width="49%" alt="Payload Studio — Generate sample orders for API testing"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.vytara.app"><img src="./assets/training.svg" width="49%" alt="Vytara — Get my fitness tracker on Google Play"></a>
-  <br>
-  <a href="https://revanthreddyabbati.github.io/TripPlanner/"><img src="./assets/travel.svg" width="49%" alt="Itinera — Plan a group trip"></a>
-  <a href="https://revanthreddyabbati.github.io/PdfEditor/"><img src="./assets/document.svg" width="49%" alt="Folio PDF — Edit a PDF in your browser"></a>
+  <a href="https://revanthreddyabbati.web.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://revanthreddyabbati.web.app/resume.pdf"><strong>Résumé</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/revanth-reddy-abbati/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; <a href="mailto:revanthreddy.abbati@gmail.com"><strong>Email</strong></a>
 </p>
 
+I help logistics teams get their first delivery live, troubleshoot the integrations behind each order and build software for my support team.
+
+![200+ active customer accounts, 14 clients onboarded and 4 support tools built](./assets/impact.svg)
+
+I joined **DispatchTrack** as a Technical Support Analyst and earned a promotion to **Customer Success Engineer** within eight months. In my first five months in the new role, I guided 14 customers through setup, integration testing, training and launch.
+
+## How I investigate a missing order
+
+*“The order is in NetSuite. Why can’t our driver see it?”* Here’s how I’d trace a sample order across systems.
+
+![Example order flow from NetSuite through a REST API to DispatchTrack and the driver's app](./assets/integration.svg)
+
+1. **Reproduce the issue.** I compare the order ID and delivery date in NetSuite with the JSON or XML request in Postman.
+2. **Find the last successful step.** I trace the ID in Elasticsearch and check the saved record with SQL. Did the request fail, or did the order arrive without a driver assignment?
+3. **Verify the fix with the customer.** I check the dispatch view and the driver’s app, then explain what changed. If it’s a product defect, I give engineering the steps to reproduce it and retest with QA.
+
+## Software I built for support teams
+
+**[Payload Studio ↗](https://revanthabbati.github.io/PayloadGenerator/)**  
+To test an integration without reusing customer data, start with a random sample order. Change its status or ID format and export a batch as JSON, XML or CSV.
+
+**[Support Ops Suite ↗](https://revanthreddyabbati.web.app/#work)**  
+My team needed a fair way to assign Zendesk tickets and a consistent way to review them. I built two tools for that work, then added a call tracker and a shared checklist for customer kickoffs.
+
+## Selected engineering work
+
+- **[Itinera](https://github.com/RevanthReddyAbbati/TripPlanner)** · The [TypeScript scheduling logic](https://github.com/RevanthReddyAbbati/TripPlanner/blob/main/src/engine/aiEdits.ts) keeps fixed stops in place when an AI assistant suggests itinerary changes. [Try the planner](https://revanthreddyabbati.github.io/TripPlanner/)
+- **[Folio PDF](https://github.com/RevanthReddyAbbati/PdfEditor)** · I wrote a [coordinate mapper](https://github.com/RevanthReddyAbbati/PdfEditor/blob/main/assets/js/export.js) to keep annotations aligned on rotated pages during export. [Open the editor](https://revanthreddyabbati.github.io/PdfEditor/)
+- **[Vytara](https://github.com/RevanthReddyAbbati/vytara)** · I shipped a fitness tracker for workout logging, nutrition and body measurements on the [web](https://vytara.web.app/) and [Google Play](https://play.google.com/store/apps/details?id=com.vytara.app).
+
 <details>
-<summary><strong>Explore the code behind the apps</strong></summary>
+<summary><strong>Technical skills and tools</strong></summary>
 
-- **[Itinera](https://github.com/RevanthReddyAbbati/TripPlanner)** · See how the [TypeScript scheduler](https://github.com/RevanthReddyAbbati/TripPlanner/blob/main/src/engine/aiEdits.ts) handles AI suggestions without moving fixed stops.
-- **[Folio PDF](https://github.com/RevanthReddyAbbati/PdfEditor)** · The [PDF export logic](https://github.com/RevanthReddyAbbati/PdfEditor/blob/main/assets/js/export.js) keeps signatures aligned when a page rotates.
-- **[Vytara](https://github.com/RevanthReddyAbbati/vytara)** · Explore the [web app](https://vytara.web.app/) to log workouts and see which muscles each exercise targets.
-
-</details>
-
-## Can you spot the bug?
-
-A sample delivery in Hyderabad is booked for **9:00 AM IST**. The driver’s app shows **2:30 PM IST**. Here’s the request the app received.
-
-```json
-{ "deliver_at": "2030-01-15T09:00:00Z" }
-```
-
-<details>
-<summary><strong>Reveal the fix</strong></summary>
-
-The final `Z` means UTC. The app added 5 hours and 30 minutes to display the time in India.
-
-For 9 AM in Hyderabad, send `2030-01-15T09:00:00+05:30` or the equivalent `2030-01-15T03:30:00Z`. I’d replay both in Postman, compare the timestamps in Elasticsearch and check the driver’s screen.
-
-</details>
-
-<details>
-<summary><strong>My technical toolkit</strong></summary>
-
-- **Integrations** · REST APIs, Postman, JSON, XML, NetSuite, Twilio, Plivo
-- **Diagnostics** · SQL, Elasticsearch, AWS S3, application logs
-- **Product development** · JavaScript, TypeScript, React, Firebase, HTML, CSS, Git
-- **Support and QA** · Zendesk, Jira, Confluence, regression testing, mobile release validation
+- **Integrations** · REST APIs, JSON, XML, Postman, NetSuite, Twilio, Plivo
+- **Diagnostics** · SQL, Elasticsearch, AWS S3, log analysis
+- **Customer success** · Onboarding, training, technical escalations, Zendesk, Jira, Confluence
+- **Development and QA** · JavaScript, TypeScript, React, Firebase, Git, regression testing, mobile release validation
 
 </details>
