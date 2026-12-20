@@ -1,10 +1,10 @@
 [![Revanth Reddy Abbati — Customer Success Engineer](./assets/profile.svg)](https://revanthreddyabbati.web.app/)
 
-**Hyderabad, India** &nbsp; · &nbsp; [Portfolio](https://revanthreddyabbati.web.app/) &nbsp; · &nbsp; [Résumé](https://revanthreddyabbati.web.app/resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/revanth-reddy-abbati/)
+[Portfolio](https://revanthreddyabbati.web.app/) &nbsp; · &nbsp; [Résumé](https://revanthreddyabbati.web.app/resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/revanth-reddy-abbati/)
 
-When a delivery order goes missing between NetSuite and DispatchTrack, I trace the request from the API payload to the application logs. Then I work with engineering and QA to verify the fix and explain it to the customer.
+When an order goes missing between NetSuite and DispatchTrack, I compare the API payload in Postman with logs in Elasticsearch. I work with engineering and QA to verify the fix, then explain what changed to the customer.
 
-I’m a **Customer Success Engineer at DispatchTrack** supporting **200+ SaaS customers**. I moved from technical support into this role within eight months and onboarded **14 customers** in my first five months.
+I support **200+ SaaS customers** as a **Customer Success Engineer at DispatchTrack** in Hyderabad, India. I earned a promotion from Technical Support Analyst within eight months and onboarded **14 customers** in my first five months in the new role.
 
 ## Tools I built for support teams
 
