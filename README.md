@@ -1,116 +1,34 @@
-<h1 align="center">Hi 👋, I'm Revanth Reddy Abbati</h1>
-<h3 align="center">Customer Success Engineer | Technical Support Engineer | M.Tech CSE Student | Tech Enthusiast</h3>
+[![Revanth Reddy Abbati — Customer Success Engineer](./assets/profile.svg)](https://revanthreddyabbati.web.app/)
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Customer+Success+Engineer;Technical+Support+Specialist;API+Troubleshooter;AI+%26+Software+Enthusiast;Always+Learning+New+Technologies" />
-</p>
+**Hyderabad, India** &nbsp; · &nbsp; [Portfolio](https://revanthreddyabbati.web.app/) &nbsp; · &nbsp; [Résumé](https://revanthreddyabbati.web.app/resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/revanth-reddy-abbati/)
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=RevanthReddyAbbati&label=Profile%20Views&color=blue&style=for-the-badge" />
-</p>
+When a delivery order goes missing between NetSuite and DispatchTrack, I trace the request from the API payload to the application logs. Then I work with engineering and QA to verify the fix and explain it to the customer.
 
----
+I’m a **Customer Success Engineer at DispatchTrack** supporting **200+ SaaS customers**. I moved from technical support into this role within eight months and onboarded **14 customers** in my first five months.
 
-## 🚀 About Me
+## Tools I built for support teams
 
-💼 Customer Success Engineer with experience supporting enterprise SaaS platforms
+**[Payload Studio](https://revanthabbati.github.io/PayloadGenerator/)** lets you reproduce an integration issue with sample orders. Start with a random payload, change the order status or ID format, then export JSON, XML or CSV for testing in Postman.
 
-🔍 Experienced in:
-- API Debugging
-- REST APIs
-- XML / JSON integrations
-- Log Analysis
-- Technical troubleshooting
+**[Support Ops Suite](https://revanthreddyabbati.web.app/#work)** grew out of our Zendesk queue. I built four tools my team uses to distribute tickets, review case quality, track calls and run customer onboarding kickoffs.
 
-🎓 Pursuing M.Tech in Computer Science Engineering
+## Selected projects
 
-🌱 Currently learning:
-- AI Applications
-- Advanced Web Technologies
-- Cloud Technologies
+<img src="./assets/itinera.svg" alt="" width="24" height="24" align="middle"> &nbsp; **[Itinera](https://github.com/RevanthReddyAbbati/TripPlanner)** &nbsp; · &nbsp; [Try the trip planner](https://revanthreddyabbati.github.io/TripPlanner/)  
+A group trip planner built with React and TypeScript. When Gemini suggests moving a stop, the [scheduling code](https://github.com/RevanthReddyAbbati/TripPlanner/blob/main/src/engine/aiEdits.ts) recalculates the day and keeps fixed stops in place.
 
-💡 Interested in:
-- Artificial Intelligence
-- Software Development
-- SaaS Platforms
-- Problem Solving
+<img src="./assets/folio.svg" alt="" width="24" height="24" align="middle"> &nbsp; **[Folio PDF](https://github.com/RevanthReddyAbbati/PdfEditor)** &nbsp; · &nbsp; [Open the editor](https://revanthreddyabbati.github.io/PdfEditor/)  
+Edit and sign PDFs in the browser without uploading them. The [export code](https://github.com/RevanthReddyAbbati/PdfEditor/blob/main/assets/js/export.js) maps annotations back to page coordinates so a signature stays in place after rotation.
 
----
+<img src="./assets/vytara.svg" alt="" width="24" height="24" align="middle"> &nbsp; **[Vytara](https://github.com/RevanthReddyAbbati/vytara)** &nbsp; · &nbsp; [Web app](https://vytara.web.app/) &nbsp; · &nbsp; [Google Play](https://play.google.com/store/apps/details?id=com.vytara.app)  
+A fitness tracker for web and Android. Log a workout, see which muscles each exercise targets and track strength, nutrition and body measurements over time.
 
-## 🛠️ Tech Stack
+<details>
+<summary><strong>Technical skills</strong></summary>
 
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+- **API troubleshooting** — REST, JSON, XML, Postman, NetSuite, Twilio, Plivo
+- **Data and diagnostics** — SQL, Elasticsearch, AWS S3, application logs
+- **Support and testing** — Zendesk, Jira, Confluence, regression testing, mobile release validation
+- **Development** — JavaScript, TypeScript, React, HTML, CSS, Firebase, Git
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
-
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql)
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-
-### Tools & Technologies
-
-![Git](https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git)
-
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
-
-![Postman](https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman)
-
-![Jira](https://img.shields.io/badge/Jira-blue?style=for-the-badge&logo=jira)
-
-![Zendesk](https://img.shields.io/badge/Zendesk-green?style=for-the-badge&logo=zendesk)
-
-![AWS](https://img.shields.io/badge/AWS-black?style=for-the-badge&logo=amazonaws)
-
----
-
-## 📌 Featured Project
-
-### Certificate Tracking Portal
-✔ Developed a web portal for tracking certificate applications.
-
-✔ Built responsive UI using HTML, CSS and JavaScript.
-
-✔ Enabled real-time record updates for staff and students.
-
----
-
-## 📈 GitHub Statistics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=RevanthReddyAbbati&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RevanthReddyAbbati&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RevanthReddyAbbati&theme=tokyonight" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=RevanthReddyAbbati&theme=onedark"/>
-</p>
-
----
-
-## 🤝 Connect with Me
-
-<p align="center">
-<a href="https://linkedin.com/in/revanth-reddy-abbati">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-</p>
-
----
-
-<h3 align="center">
-"Keep Learning, Keep Building 🚀"
-</h3>
+</details>
