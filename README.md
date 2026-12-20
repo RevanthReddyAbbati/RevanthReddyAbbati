@@ -6,29 +6,29 @@
   <a href="https://revanthreddyabbati.web.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://revanthreddyabbati.web.app/resume.pdf"><strong>Résumé</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/revanth-reddy-abbati/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp; <a href="mailto:revanthreddy.abbati@gmail.com"><strong>Email</strong></a>
 </p>
 
-I help logistics teams get their first delivery live, troubleshoot the integrations behind each order and build software for my support team.
+I help **200+ customers** connect their order systems to DispatchTrack. When an order goes missing, I trace it from the API request to the driver’s app. I also build tools for the support team.
 
 ![200+ active customer accounts, 14 clients onboarded and 4 support tools built](./assets/impact.svg)
 
-I joined **DispatchTrack** as a Technical Support Analyst and earned a promotion to **Customer Success Engineer** within eight months. In my first five months in the new role, I guided 14 customers through setup, integration testing, training and launch.
+I earned a promotion from Technical Support Analyst to **Customer Success Engineer** within eight months. In my first five months in the role, I guided **14 customers** through setup, testing, training and launch.
 
-## How I investigate a missing order
+## Tracing a missing order
 
-*“The order is in NetSuite. Why can’t our driver see it?”* Here’s how I’d trace a sample order across systems.
+*“The order is in NetSuite. Why can’t our driver see it?”* In this example, I’d follow the order ID from source to destination.
 
 ![Example order flow from NetSuite through a REST API to DispatchTrack and the driver's app](./assets/integration.svg)
 
 1. **Reproduce the issue.** I compare the order ID and delivery date in NetSuite with the JSON or XML request in Postman.
 2. **Find the last successful step.** I trace the ID in Elasticsearch and check the saved record with SQL. Did the request fail, or did the order arrive without a driver assignment?
-3. **Verify the fix with the customer.** I check the dispatch view and the driver’s app, then explain what changed. If it’s a product defect, I give engineering the steps to reproduce it and retest with QA.
+3. **Verify the fix with the customer.** For a product defect, I share the steps with engineering and retest with QA. I confirm the order appears in both the dispatch view and the driver’s app, then explain what changed.
 
 ## Software I built for support teams
 
-**[Payload Studio ↗](https://revanthabbati.github.io/PayloadGenerator/)**  
+**[Payload Studio](https://revanthabbati.github.io/PayloadGenerator/)**  
 To test an integration without reusing customer data, start with a random sample order. Change its status or ID format and export a batch as JSON, XML or CSV.
 
-**[Support Ops Suite ↗](https://revanthreddyabbati.web.app/#work)**  
-My team needed a fair way to assign Zendesk tickets and a consistent way to review them. I built two tools for that work, then added a call tracker and a shared checklist for customer kickoffs.
+**Support Ops Suite**  
+My team needed a fair way to assign Zendesk tickets and a consistent way to review them. I built two tools for that work, then added a call tracker and a shared checklist for customer kickoffs. [See the suite in my portfolio](https://revanthreddyabbati.web.app/#work)
 
 ## Selected engineering work
 
